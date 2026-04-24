@@ -1,0 +1,29 @@
+{
+  "device": "0",
+  "model": "yolov8n.pt",
+  "data": "coco128.yaml",
+  "epochs": 20,
+  "class_ids": [
+    2,
+    3,
+    5,
+    7
+  ],
+  "class_names": [
+    "car",
+    "motorcycle",
+    "bus",
+    "truck"
+  ],
+  "metrics": {
+    "detection_precision": 0.8384015449158806,
+    "detection_recall": 0.6320553543842614,
+    "detection_f1": 0.7207503815179223,
+    "mAP50": 0.7187965449392976,
+    "mAP50_95": 0.5747883849609169,
+    "macro_precision_from_cm": 0.8807471264367817,
+    "macro_recall_from_cm": 0.6122670807453416,
+    "macro_f1_from_cm": 0.7145299145299145,
+    "class_accuracy_from_cm": 0.7375
+  }
+}
